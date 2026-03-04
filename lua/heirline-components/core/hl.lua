@@ -103,6 +103,8 @@ function M.get_colors()
   local Error = M.get_hlgroup("Error", { fg = C.red, bg = C.bg })
   local StatusLine =
       M.get_hlgroup("StatusLine", { fg = C.fg, bg = C.dark_bg })
+  local StatusLineNC =
+      M.get_hlgroup("StatusLineNC", { fg = C.nc_fg, bg = C.nc_bg })
   local TabLine = M.get_hlgroup("TabLine", { fg = C.grey, bg = C.none })
   local TabLineFill =
       M.get_hlgroup("TabLineFill", { fg = C.fg, bg = C.dark_bg })
@@ -153,6 +155,8 @@ function M.get_colors()
     close_fg = Error.fg,
     fg = StatusLine.fg,
     bg = StatusLine.bg,
+    nc_fg = StatusLineNC.fg,
+    nc_bg = StatusLineNC.bg,
     section_fg = StatusLine.fg,
     section_bg = StatusLine.bg,
     git_branch_fg = Conditional.fg,
